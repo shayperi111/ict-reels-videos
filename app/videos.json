@@ -1,0 +1,38 @@
+{
+ "base": "https://cdn.jsdelivr.net/gh/shayperi111/ict-reels-videos@f745c7f573040e59654602b75099a6f095e88853/app/",
+ "lessons": {
+  "liquidity": [
+   [
+    "liquidity",
+    "מה זאת נזילות?",
+    "0:36"
+   ],
+   [
+    "sweep",
+    "Sweep: לקיחת נזילות",
+    "0:34"
+   ]
+  ],
+  "structure": [
+   [
+    "structure",
+    "BOS מול MSS",
+    "0:41"
+   ]
+  ],
+  "fvg": [
+   [
+    "fvg",
+    "איך נוצר FVG",
+    "0:37"
+   ]
+  ],
+  "mmbm": [
+   [
+    "mmbm",
+    "ששת השלבים של MMBM",
+    "0:58"
+   ]
+  ]
+ }
+}
