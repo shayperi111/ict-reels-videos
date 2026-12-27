@@ -1,5 +1,5 @@
 {
- "base": "https://cdn.jsdelivr.net/gh/shayperi111/ict-reels-videos@f745c7f573040e59654602b75099a6f095e88853/app/",
+ "base": "https://cdn.jsdelivr.net/gh/shayperi111/ict-reels-videos@c7ae93a46956e71b1f4216b24e2e655dd2c3b448/app/",
  "lessons": {
   "liquidity": [
    [
@@ -23,8 +23,8 @@
   "fvg": [
    [
     "fvg",
-    "איך נוצר FVG",
-    "0:37"
+    "מה זה FVG, ולמה המחיר חוזר אליו",
+    "0:45"
    ]
   ],
   "mmbm": [
