@@ -1,5 +1,5 @@
 {
- "base": "https://cdn.jsdelivr.net/gh/shayperi111/ict-reels-videos@c7ae93a46956e71b1f4216b24e2e655dd2c3b448/app/",
+ "base": "https://cdn.jsdelivr.net/gh/shayperi111/ict-reels-videos@b988ee1bf58c71de88824c3a0df020de728fcc53/app/",
  "lessons": {
   "liquidity": [
    [
@@ -25,6 +25,11 @@
     "fvg",
     "מה זה FVG, ולמה המחיר חוזר אליו",
     "0:45"
+   ],
+   [
+    "ifvg",
+    "Inverse FVG: כשהפער מתהפך",
+    "0:39"
    ]
   ],
   "mmbm": [
