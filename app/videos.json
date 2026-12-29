@@ -1,5 +1,5 @@
 {
- "base": "https://cdn.jsdelivr.net/gh/shayperi111/ict-reels-videos@b988ee1bf58c71de88824c3a0df020de728fcc53/app/",
+ "base": "https://cdn.jsdelivr.net/gh/shayperi111/ict-reels-videos@1c5343199521981fc6d91d2bc328a03bbc7292cd/app/",
  "lessons": {
   "liquidity": [
    [
@@ -30,6 +30,11 @@
     "ifvg",
     "Inverse FVG: כשהפער מתהפך",
     "0:39"
+   ],
+   [
+    "disp",
+    "Displacement: תנועה חזקה ששוברת מבנה",
+    "0:49"
    ]
   ],
   "mmbm": [
