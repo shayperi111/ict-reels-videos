@@ -1,5 +1,5 @@
 {
- "base": "https://cdn.jsdelivr.net/gh/shayperi111/ict-reels-videos@1c5343199521981fc6d91d2bc328a03bbc7292cd/app/",
+ "base": "https://cdn.jsdelivr.net/gh/shayperi111/ict-reels-videos@3e230d7bc329b20f8763d4b298771ad75f4d9df6/app/",
  "lessons": {
   "liquidity": [
    [
@@ -42,6 +42,13 @@
     "mmbm",
     "ששת השלבים של MMBM",
     "0:58"
+   ]
+  ],
+  "orderblock": [
+   [
+    "orderblock",
+    "Order Block: מה זה ואיך מוצאים אותו",
+    "0:49"
    ]
   ]
  }
