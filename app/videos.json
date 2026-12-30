@@ -1,5 +1,5 @@
 {
- "base": "https://cdn.jsdelivr.net/gh/shayperi111/ict-reels-videos@2a9d2e38a44f52d17d0956552bae6010e5cbcf81/app/",
+ "base": "https://cdn.jsdelivr.net/gh/shayperi111/ict-reels-videos@862e1ab2d2f1bff631f322077439832c3250a1e3/app/",
  "lessons": {
   "liquidity": [
    [
@@ -49,6 +49,11 @@
     "orderblock",
     "Order Block: מה זה ואיך מוצאים אותו",
     "0:49"
+   ],
+   [
+    "breaker",
+    "Breaker Block: Order Block שהפך",
+    "0:54"
    ]
   ],
   "premium": [
